@@ -153,7 +153,7 @@ When extending the engine:
 
 ## 📝 License
 
-[Add your license information here]
+GNU GPLv3
 
 ---
 
